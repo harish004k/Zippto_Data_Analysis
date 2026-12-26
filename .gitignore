@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Data files
+data/raw/
+data/cleaned/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
