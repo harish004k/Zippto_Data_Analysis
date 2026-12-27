@@ -1,17 +1,30 @@
-# Virtual environment
+# Python virtual environment
 .venv/
 venv/
 
-# Data files
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw and cleaned datasets
 data/raw/
 data/cleaned/
 
-# Python
-__pycache__/
-*.pyc
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Secrets
+# Environment variables and secrets
 .env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
