@@ -217,4 +217,4 @@ The Zippto Night Owl analysis identifies promising night-time demand, strong rep
 
 However, night operations currently have negative contribution after fixed store costs. Improving unit economics should be a priority before expanding night delivery operations.
 
-This project demonstrates practical skills in Python data analysis, data cleaning, business metrics, experimentation and time-series forecasting.
+This project demonstrates practical skills in Python data analysis, data cleaning, business metrics, experimentation and time-series forecasting.s
